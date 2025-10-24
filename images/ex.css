@@ -1,0 +1,15 @@
+.about
+{
+    width:500px;
+    height:400px;
+    background:pink;
+    color:red;
+}
+html,body
+{
+    margin:0;
+    background:#eeeeee;
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+}
